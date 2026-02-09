@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../fnGetAllMovies/fnGetAllMovies.csproj" Id="9a7333a3-f367-4b88-8261-09a74f0ef837" />
+  <Project Path="../fnGetMovieDetail/fnGetMovieDetail.csproj" Id="60981a51-cbf3-41d3-938a-a06f27ca6be6" />
+  <Project Path="../fnPostDatabase/fnPostDatabase.csproj" Id="51e833f2-6e0f-4df0-8c0e-e6795b626603" />
+  <Project Path="fnPostDataStorage/fnPostDataStorage.csproj" />
+</Solution>
